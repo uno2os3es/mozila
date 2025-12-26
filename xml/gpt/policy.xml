@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<PolicyDocument xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Id="AndroidSkyDriveClientSettings">
+  <RangeRule Name="PolicyDocumentPollIntervalSeconds" Start="86400" End="86400" />
+  <RangeRule Name="BackoffOnErrorsIntervalSeconds" Start="60" End="120" />
+  <RangeRule Name="BackoffOnInvalidPolicyIntervalSeconds" Start="172800" End="259200" />
+  <Rule Name="JSONApiBaseUrl" Value="https://skyapi.live.net/API/2/" />
+  <Rule Name="JSONApiBVTUrl" Value="https://skyapi-bvt.live-tst.net/API/2/" />
+  <Rule Name="JSONApiINTUrl" Value="https://skyapi.live-tst.net/API/2/" />
+  <Rule Name="JSONApiCurrentUrl" Value="https://skyapi-current.live-tst.net/API/2/" />
+  <Rule Name="RegisterNotificationSubscriptionUrl" Value="https://skyapi.live.net/API/2/RegisterNotificationSubscription"/>
+  <Rule Name="DeleteNotificationSubscriptionUrl" Value="https://skyapi.live.net/API/2/DeleteNotificationSubscription"/>
+  <Rule Name="NotificationSubscriptionSecondsToExpiry" Value="604800" />
+  <Rule Name="NotificationSubscriptionSecondsToPreRenewal" Value="302400" />
+  <Rule Name="UserResolutionRamp" Value="1" />
+  <Rule Name="UserFirstRunRamp" Value="1" />
+  <Rule Name="PerFileSizeLimitBytes" Value="2147483647" />
+  <Rule Name="FileNameLimit" Value="255" />
+  <MimeTypeMappings>
+    <MimeTypeMapping Extension=".xltm" MimeType="application/vnd.ms-excel.template.macroenabled.12" />
+    <MimeTypeMapping Extension=".xlsm" MimeType="application/vnd.ms-excel.sheet.macroenabled.12" />
+    <MimeTypeMapping Extension=".dotm" MimeType="application/vnd.ms-word.template.macroenabled.12" />
+    <MimeTypeMapping Extension=".docm" MimeType="application/vnd.ms-word.document.macroenabled.12" />
+    <MimeTypeMapping Extension=".ppsm" MimeType="application/vnd.ms-powerpoint.slideshow.macroenabled.12" />
+    <MimeTypeMapping Extension=".pptm" MimeType="application/vnd.ms-powerpoint.presentation.macroenabled.12" />
+    <MimeTypeMapping Extension=".md" MimeType="text/plain" />
+    <MimeTypeMapping Extension=".rst" MimeType="text/plain" />
+    <MimeTypeMapping Extension=".yaml" MimeType="text/plain" />
+  </MimeTypeMappings>
+</PolicyDocument>

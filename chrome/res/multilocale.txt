@@ -1,0 +1,1 @@
+ar,be,bg,ca,cs,da,de,el,es-ES,fa,fi,fr,ga-IE,he,hu,id,is,it,ja,ka,ko,lt,my,nb-NO,nl,pl,pt-BR,pt-PT,ro,ru,sq,sv-SE,th,tr,uk,vi,zh-CN,zh-TW,en-US

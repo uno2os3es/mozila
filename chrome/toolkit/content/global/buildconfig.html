@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+  <head>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src chrome:; object-src 'none'"
+    />
+    <meta charset="UTF-8" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="viewport" content="width=device-width; user-scalable=false;" />
+    <title>Build Configuration</title>
+    <link
+      rel="stylesheet"
+      href="chrome://global/skin/in-content/info-pages.css"
+      type="text/css"
+    />
+    <link
+      rel="stylesheet"
+      href="chrome://global/content/buildconfig.css"
+      type="text/css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Build Configuration</h1>
+      <p>
+        Please be aware that this page doesn't reflect all the options used to
+        build Tor Browser.
+      </p>
+      <h2>Source</h2>
+      <p>
+        Built from
+        <a
+          href="https://gitlab.torproject.org/tpo/applications/tor-browser/-/commit/2035d30bc4872f40cad7d99a874d6863d635bf60"
+          >https://gitlab.torproject.org/tpo/applications/tor-browser/-/commit/2035d30bc4872f40cad7d99a874d6863d635bf60</a
+        >
+      </p>
+      <h2>Build platform</h2>
+      <table class="build-platform-table">
+        <tbody>
+          <tr>
+            <th>target</th>
+          </tr>
+          <tr>
+            <td>arm64-v8a</td>
+            <td>armeabi-v7a</td>
+            <td>x86</td>
+            <td>x86_64</td>
+          </tr>
+        </tbody>
+      </table>
+      <h2>Configure options</h2>
+      <p>
+        --enable-application=mobile/android MOZILLA_OFFICIAL=1
+        --enable-update-channel=release --disable-compile-environment
+        --disable-tests
+        MOZ_SOURCE_REPO=https://gitlab.torproject.org/tpo/applications/tor-browser
+        MOZ_SOURCE_CHANGESET=2035d30bc4872f40cad7d99a874d6863d635bf60
+        --enable-minify=properties MOZ_TELEMETRY_REPORTING= --disable-webrtc
+        --enable-proxy-bypass-protection --without-wasm-sandboxed-libraries
+        --disable-backgroundtasks
+        --with-branding=mobile/android/branding/tb-release
+        --disable-crashreporter --disable-parental-controls
+        --disable-system-policies
+        --with-android-sdk=/var/tmp/dist/android-toolchain/android-sdk-linux
+        --with-java-bin-path=/usr/lib/jvm/java-1.17.0-openjdk-amd64/bin
+        --with-gradle=/var/tmp/dist/android-toolchain/gradle/bin/gradle
+        'GRADLE_FLAGS=--no-daemon --offline
+        -Dmaven.repo.local=/var/tmp/dist/geckoview'
+        GRADLE_MAVEN_REPOSITORIES=file:///var/tmp/dist/gradle-dependencies,file:///var/tmp/dist/gradle-dependencies/maven2
+        MOZ_ANDROID_FAT_AAR_ARCHITECTURES=armeabi-v7a,arm64-v8a,x86,x86_64
+        --with-base-browser-version=15.0.3
+      </p>
+    </div>
+  </body>
+</html>
